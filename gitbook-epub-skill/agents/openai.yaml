@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitBook 风格 EPUB"
+  short_description: "抓取文档网站并制作具有 GitBook 阅读风格的 EPUB 电子书"
+  default_prompt: "使用 $gitbook-epub，把这个网站整理成 GitBook 风格的 EPUB 电子书。"

@@ -1,0 +1,127 @@
+@charset "UTF-8";
+/* GitBook-inspired reflowable EPUB theme. Adapted values, not official CSS.
+   Baseline reviewed 2026-11-22. No remote dependencies or forced overrides. */
+@page { margin: 1em 0.8em; }
+html { -epub-writing-mode: horizontal-tb; }
+body {
+  margin: 0; padding: 0;
+  /* Inter supplies Latin glyphs; PingFang is the first CJK fallback. */
+  font-family: "Inter", "PingFang SC", "PingFang TC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 1em; line-height: 1.75;
+  color: #1d1d1d; background-color: #ffffff;
+  text-align: left; text-indent: 0;
+  word-wrap: break-word; overflow-wrap: break-word;
+  orphans: 2; widows: 2;
+}
+p { margin: 0 0 0.9em; text-indent: 0; }
+.latin { line-height: 1.65; }
+h1, h2, h3, h4, h5, h6 {
+  color: #1d1d1d; font-family: inherit; font-weight: 700;
+  text-align: left; text-indent: 0;
+  page-break-after: avoid; break-after: avoid;
+  -webkit-hyphens: none; hyphens: none;
+}
+h1 { font-size: 2.25em; line-height: 1.22; margin: 0 0 0.7em; }
+h2 { font-size: 1.5em; line-height: 1.35; margin: 1.9em 0 0.65em; }
+h3 { font-size: 1.25em; line-height: 1.4; margin: 1.6em 0 0.55em; }
+h4 { font-size: 1.0625em; line-height: 1.45; margin: 1.35em 0 0.5em; }
+h5, h6 { font-size: 1em; line-height: 1.5; margin: 1.25em 0 0.45em; }
+.subtitle { color: #6e6e6e; font-size: 1.125em; line-height: 1.6; margin: -0.25em 0 1.7em; }
+.eyebrow { color: #6e6e6e; font-size: 0.8125em; letter-spacing: 0.06em; margin: 0 0 1em; }
+a { color: #9b3517; text-decoration: underline; text-decoration-color: #fe551b; overflow-wrap: anywhere; }
+strong, b { font-weight: 700; }
+hr { border: 0; border-top: 1px solid #e5e5e5; margin: 1.8em 0; }
+ul, ol { margin: 0.45em 0 1em; padding-left: 1.55em; }
+li { margin: 0.3em 0; padding-left: 0.1em; }
+li > p { margin-bottom: 0.4em; }
+li > ul, li > ol { margin-top: 0.35em; margin-bottom: 0.45em; }
+dt { font-weight: 700; margin-top: 0.8em; }
+dd { margin: 0.2em 0 0.7em 1.2em; }
+code, kbd, samp, pre {
+  font-family: Consolas, "IBM Plex Mono", "SFMono-Regular", Menlo,
+    "Liberation Mono", "PingFang SC", "PingFang TC", "Noto Sans Mono CJK SC", monospace;
+}
+code, kbd, samp {
+  font-size: 0.9em; background-color: #f2f2f2;
+  border-radius: 0.25em; padding: 0.08em 0.28em;
+  word-wrap: break-word; overflow-wrap: anywhere;
+}
+pre {
+  font-size: 0.875em; line-height: 1.55; margin: 1.15em 0; padding: 0.95em 1em;
+  border: 1px solid #e5e5e5; border-radius: 0.75em;
+  color: #1d1d1d; background-color: #f7f7f7;
+  white-space: pre-wrap; word-wrap: break-word; overflow-wrap: anywhere; tab-size: 4;
+  page-break-inside: auto; break-inside: auto;
+}
+pre code {
+  font-size: 1em; line-height: inherit; padding: 0; background: transparent;
+  border: 0; border-radius: 0; white-space: inherit; color: inherit;
+}
+.code-title {
+  font-size: 0.8125em; font-weight: 700; margin: 1.3em 0 -0.25em; padding: 0.35em 0;
+  color: #6e6e6e; page-break-after: avoid; break-after: avoid;
+}
+/* Optional static Prism/Pandoc highlighting. */
+.token.comment, .co { color: #666666; }
+.token.keyword, .kw { color: #7c3c8c; }
+.token.string, .st { color: #216844; }
+.token.number, .dv { color: #925000; }
+blockquote {
+  margin: 1.25em 0; padding: 0.15em 0 0.15em 1em;
+  border-left: 0.2em solid #d9d9d9; color: #5c5c5c;
+}
+blockquote > :last-child { margin-bottom: 0; }
+.callout {
+  margin: 1.25em 0; padding: 0.85em 1em;
+  border: 1px solid #e5e5e5; border-left: 0.22em solid #8a8a8a;
+  border-radius: 0.65em; background-color: #f7f7f7; color: #1d1d1d;
+  page-break-inside: auto; break-inside: auto;
+}
+.callout.info { border-left-color: #737373; background-color: #f7f7f7; }
+.callout.success { border-left-color: #238452; background-color: #f1f8f4; }
+.callout.warning { border-left-color: #a66a12; background-color: #fff9ed; }
+.callout.danger { border-left-color: #bb3e3e; background-color: #fff3f3; }
+.callout-title { font-weight: 700; margin: 0 0 0.4em; page-break-after: avoid; break-after: avoid; }
+.callout > :last-child { margin-bottom: 0; }
+.tab-title, .disclosure-title { font-weight: 700; margin: 1.25em 0 0.5em; page-break-after: avoid; break-after: avoid; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9em; line-height: 1.6; margin: 1.2em 0; }
+caption { font-weight: 700; text-align: left; margin: 0 0 0.5em; }
+th, td { border: 1px solid #e5e5e5; padding: 0.6em 0.7em; vertical-align: top; text-align: left; word-wrap: break-word; overflow-wrap: anywhere; }
+th { background-color: #f7f7f7; font-weight: 700; }
+thead { display: table-header-group; }
+/* Large rows may split; forcing avoid on every row causes blank pages. */
+tr { page-break-inside: auto; break-inside: auto; }
+figure { margin: 1.4em 0; text-align: center; }
+img, svg { max-width: 100%; height: auto; }
+figure img { display: block; margin: 0 auto; }
+figcaption { color: #6e6e6e; font-size: 0.8125em; line-height: 1.6; margin-top: 0.55em; text-align: center; }
+.source-note, .footnotes { font-size: 0.8125em; line-height: 1.65; color: #6e6e6e; }
+.source-note { margin-top: 2.4em; padding-top: 0.8em; border-top: 1px solid #e5e5e5; }
+nav ol { list-style-type: none; padding-left: 0; }
+nav ol ol { padding-left: 1.15em; }
+nav li { margin: 0.55em 0; }
+nav a { color: #1d1d1d; text-decoration: none; }
+/* Enhancement only; readers may substitute their own night/sepia theme. */
+@media (prefers-color-scheme: dark) {
+  body { color: #e5e5e5; background-color: #191919; }
+  h1, h2, h3, h4, h5, h6, nav a { color: #f2f2f2; }
+  a { color: #ffb59c; text-decoration-color: #ff9a78; }
+  .subtitle, .eyebrow, figcaption, .source-note, .footnotes, .code-title { color: #b5b5b5; }
+  code, kbd, samp { background-color: #2b2b2b; }
+  pre, th { color: #e5e5e5; background-color: #242424; }
+  pre, th, td, .source-note { border-color: #444444; }
+  pre code { background: transparent; }
+  hr { border-top-color: #444444; }
+  blockquote { color: #c5c5c5; border-left-color: #6e6e6e; }
+  .callout { color: #e5e5e5; border-color: #444444; }
+  .callout.info { background-color: #252525; border-left-color: #b5b5b5; }
+  .callout.success { background-color: #1b2b22; border-left-color: #71b78f; }
+  .callout.warning { background-color: #302719; border-left-color: #d7a954; }
+  .callout.danger { background-color: #321f1f; border-left-color: #e58d8d; }
+  .token.comment, .co { color: #b5b5b5; }
+  .token.keyword, .kw { color: #dbb0ee; }
+  .token.string, .st { color: #a6d5b4; }
+  .token.number, .dv { color: #ebc285; }
+}

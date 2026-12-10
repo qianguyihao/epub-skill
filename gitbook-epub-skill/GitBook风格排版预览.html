@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>GitBook 风格排版预览</title><style>@charset "UTF-8";
+/* GitBook-inspired reflowable EPUB theme. Adapted values, not official CSS.
+   Baseline reviewed 2026-11-22. No remote dependencies or forced overrides. */
+@page { margin: 1em 0.8em; }
+html { -epub-writing-mode: horizontal-tb; }
+body {
+  margin: 0; padding: 0;
+  /* Inter supplies Latin glyphs; PingFang is the first CJK fallback. */
+  font-family: "Inter", "PingFang SC", "PingFang TC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 1em; line-height: 1.75;
+  color: #1d1d1d; background-color: #ffffff;
+  text-align: left; text-indent: 0;
+  word-wrap: break-word; overflow-wrap: break-word;
+  orphans: 2; widows: 2;
+}
+p { margin: 0 0 0.9em; text-indent: 0; }
+.latin { line-height: 1.65; }
+h1, h2, h3, h4, h5, h6 {
+  color: #1d1d1d; font-family: inherit; font-weight: 700;
+  text-align: left; text-indent: 0;
+  page-break-after: avoid; break-after: avoid;
+  -webkit-hyphens: none; hyphens: none;
+}
+h1 { font-size: 2.25em; line-height: 1.22; margin: 0 0 0.7em; }
+h2 { font-size: 1.5em; line-height: 1.35; margin: 1.9em 0 0.65em; }
+h3 { font-size: 1.25em; line-height: 1.4; margin: 1.6em 0 0.55em; }
+h4 { font-size: 1.0625em; line-height: 1.45; margin: 1.35em 0 0.5em; }
+h5, h6 { font-size: 1em; line-height: 1.5; margin: 1.25em 0 0.45em; }
+.subtitle { color: #6e6e6e; font-size: 1.125em; line-height: 1.6; margin: -0.25em 0 1.7em; }
+.eyebrow { color: #6e6e6e; font-size: 0.8125em; letter-spacing: 0.06em; margin: 0 0 1em; }
+a { color: #9b3517; text-decoration: underline; text-decoration-color: #fe551b; overflow-wrap: anywhere; }
+strong, b { font-weight: 700; }
+hr { border: 0; border-top: 1px solid #e5e5e5; margin: 1.8em 0; }
+ul, ol { margin: 0.45em 0 1em; padding-left: 1.55em; }
+li { margin: 0.3em 0; padding-left: 0.1em; }
+li > p { margin-bottom: 0.4em; }
+li > ul, li > ol { margin-top: 0.35em; margin-bottom: 0.45em; }
+dt { font-weight: 700; margin-top: 0.8em; }
+dd { margin: 0.2em 0 0.7em 1.2em; }
+code, kbd, samp, pre {
+  font-family: Consolas, "IBM Plex Mono", "SFMono-Regular", Menlo,
+    "Liberation Mono", "PingFang SC", "PingFang TC", "Noto Sans Mono CJK SC", monospace;
+}
+code, kbd, samp {
+  font-size: 0.9em; background-color: #f2f2f2;
+  border-radius: 0.25em; padding: 0.08em 0.28em;
+  word-wrap: break-word; overflow-wrap: anywhere;
+}
+pre {
+  font-size: 0.875em; line-height: 1.55; margin: 1.15em 0; padding: 0.95em 1em;
+  border: 1px solid #e5e5e5; border-radius: 0.75em;
+  color: #1d1d1d; background-color: #f7f7f7;
+  white-space: pre-wrap; word-wrap: break-word; overflow-wrap: anywhere; tab-size: 4;
+  page-break-inside: auto; break-inside: auto;
+}
+pre code {
+  font-size: 1em; line-height: inherit; padding: 0; background: transparent;
+  border: 0; border-radius: 0; white-space: inherit; color: inherit;
+}
+.code-title {
+  font-size: 0.8125em; font-weight: 700; margin: 1.3em 0 -0.25em; padding: 0.35em 0;
+  color: #6e6e6e; page-break-after: avoid; break-after: avoid;
+}
+/* Optional static Prism/Pandoc highlighting. */
+.token.comment, .co { color: #666666; }
+.token.keyword, .kw { color: #7c3c8c; }
+.token.string, .st { color: #216844; }
+.token.number, .dv { color: #925000; }
+blockquote {
+  margin: 1.25em 0; padding: 0.15em 0 0.15em 1em;
+  border-left: 0.2em solid #d9d9d9; color: #5c5c5c;
+}
+blockquote > :last-child { margin-bottom: 0; }
+.callout {
+  margin: 1.25em 0; padding: 0.85em 1em;
+  border: 1px solid #e5e5e5; border-left: 0.22em solid #8a8a8a;
+  border-radius: 0.65em; background-color: #f7f7f7; color: #1d1d1d;
+  page-break-inside: auto; break-inside: auto;
+}
+.callout.info { border-left-color: #737373; background-color: #f7f7f7; }
+.callout.success { border-left-color: #238452; background-color: #f1f8f4; }
+.callout.warning { border-left-color: #a66a12; background-color: #fff9ed; }
+.callout.danger { border-left-color: #bb3e3e; background-color: #fff3f3; }
+.callout-title { font-weight: 700; margin: 0 0 0.4em; page-break-after: avoid; break-after: avoid; }
+.callout > :last-child { margin-bottom: 0; }
+.tab-title, .disclosure-title { font-weight: 700; margin: 1.25em 0 0.5em; page-break-after: avoid; break-after: avoid; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9em; line-height: 1.6; margin: 1.2em 0; }
+caption { font-weight: 700; text-align: left; margin: 0 0 0.5em; }
+th, td { border: 1px solid #e5e5e5; padding: 0.6em 0.7em; vertical-align: top; text-align: left; word-wrap: break-word; overflow-wrap: anywhere; }
+th { background-color: #f7f7f7; font-weight: 700; }
+thead { display: table-header-group; }
+/* Large rows may split; forcing avoid on every row causes blank pages. */
+tr { page-break-inside: auto; break-inside: auto; }
+figure { margin: 1.4em 0; text-align: center; }
+img, svg { max-width: 100%; height: auto; }
+figure img { display: block; margin: 0 auto; }
+figcaption { color: #6e6e6e; font-size: 0.8125em; line-height: 1.6; margin-top: 0.55em; text-align: center; }
+.source-note, .footnotes { font-size: 0.8125em; line-height: 1.65; color: #6e6e6e; }
+.source-note { margin-top: 2.4em; padding-top: 0.8em; border-top: 1px solid #e5e5e5; }
+nav ol { list-style-type: none; padding-left: 0; }
+nav ol ol { padding-left: 1.15em; }
+nav li { margin: 0.55em 0; }
+nav a { color: #1d1d1d; text-decoration: none; }
+/* Enhancement only; readers may substitute their own night/sepia theme. */
+@media (prefers-color-scheme: dark) {
+  body { color: #e5e5e5; background-color: #191919; }
+  h1, h2, h3, h4, h5, h6, nav a { color: #f2f2f2; }
+  a { color: #ffb59c; text-decoration-color: #ff9a78; }
+  .subtitle, .eyebrow, figcaption, .source-note, .footnotes, .code-title { color: #b5b5b5; }
+  code, kbd, samp { background-color: #2b2b2b; }
+  pre, th { color: #e5e5e5; background-color: #242424; }
+  pre, th, td, .source-note { border-color: #444444; }
+  pre code { background: transparent; }
+  hr { border-top-color: #444444; }
+  blockquote { color: #c5c5c5; border-left-color: #6e6e6e; }
+  .callout { color: #e5e5e5; border-color: #444444; }
+  .callout.info { background-color: #252525; border-left-color: #b5b5b5; }
+  .callout.success { background-color: #1b2b22; border-left-color: #71b78f; }
+  .callout.warning { background-color: #302719; border-left-color: #d7a954; }
+  .callout.danger { background-color: #321f1f; border-left-color: #e58d8d; }
+  .token.comment, .co { color: #b5b5b5; }
+  .token.keyword, .kw { color: #dbb0ee; }
+  .token.string, .st { color: #a6d5b4; }
+  .token.number, .dv { color: #ebc285; }
+}
+</style><style>body{max-width:44em;margin:0 auto;padding:2.5em 1.25em;font-size:18px;box-sizing:border-box} @media(max-width:480px){body{padding:1.5em 1em;font-size:16px}}</style></head><body>
+<p class="eyebrow">GITBOOK 风格 · EPUB 排版小样</p>
+<h1 id="reading">从网页到电子书</h1>
+<p class="subtitle">清晰的层级，舒展的留白，让阅读自然发生。</p>
+<p>这是一份原创排版示例，用于查看同一套样式在电子书中的效果。它参考 GitBook 官方文档的浅色阅读风格，并为中文、窄屏和可调字号作了适配。</p>
+<h2 id="rhythm">让内容拥有阅读节奏</h2>
+<p>中文优先使用苹方，西文优先使用 Inter，代码优先使用 Consolas。正文左对齐，首行不缩进。段落通过适度留白分开，标题通过字级和字重建立层次。<strong>重要信息清晰可见</strong>，又不会处处抢夺注意力。</p>
+<p>配置名称如 <code>chapter_order</code> 使用轻量的行内代码样式。需要补充背景时，可以保留<a href="https://gitbook.com/docs">原始文档链接</a>，也可以跳转到书内的<a href="#preview-callouts">提示框示例</a>。</p>
+<aside class="callout info"><p class="callout-title">提示</p><p>电子书保留的是阅读风格。字体、字号和分页会受到阅读器设置的影响。</p></aside>
+<h2 id="code">代码也应该轻松阅读</h2>
+<p>浅灰底、细边框和柔和圆角将代码与正文区分开。长行通过视觉折行完整显示，不改变原始代码文本。</p>
+<p class="code-title">book.config.json</p>
+<pre><code>{
+  "title": "我的离线文档",
+  "language": "zh-CN",
+  "theme": "gitbook-epub",
+  "description": "将正文、图片、链接和目录整理成一本可以随时阅读的电子书。"
+}</code></pre>
+<h3 id="details">有层次的细节</h3>
+<ul><li>保留原站的阅读顺序和有意义的标题。</li><li>将所有代码标签页展开，避免遗漏内容。</li><li>图片随可用宽度缩放，说明文字放在图片下方。</li></ul>
+<figure><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NDAiIGhlaWdodD0iMTcwIiB2aWV3Qm94PSIwIDAgODQwIDE3MCI+CjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI4MzgiIGhlaWdodD0iMTY4IiByeD0iMTgiIGZpbGw9IiNmYWZhZmEiIHN0cm9rZT0iI2U1ZTVlNSIvPgo8ZyBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkOWQ5ZDkiPjxyZWN0IHg9IjI4IiB5PSI0NSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MCIgcng9IjEyIi8+PHJlY3QgeD0iMzE1IiB5PSI0NSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MCIgcng9IjEyIi8+PHJlY3QgeD0iNjAyIiB5PSI0NSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI4MCIgcng9IjEyIi8+PC9nPgo8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZTU1MWIiIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTI1MiA4NWg0NW0tMTAtOCAxMCA4LTEwIDgiLz48cGF0aCBkPSJNNTM5IDg1aDQ1bS0xMC04IDEwIDgtMTAgOCIvPjwvZz4KPGcgZmlsbD0iIzFkMWQxZCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjx0ZXh0IHg9IjEzMyIgeT0iOTIiPldlYiBzb3VyY2VzPC90ZXh0Pjx0ZXh0IHg9IjQyMCIgeT0iOTIiPkNsZWFuIGNvbnRlbnQ8L3RleHQ+PHRleHQgeD0iNzA3IiB5PSI5MiI+RVBVQjwvdGV4dD48L2c+PC9zdmc+" alt="网页来源经过正文整理后生成 EPUB 的三步流程"/><figcaption>图 1 · 保留内容结构，再统一排版。</figcaption></figure>
+<blockquote><p>好的文档排版，让结构自然浮现，让文字始终成为主角。</p></blockquote>
+<p class="latin">A quiet layout helps readers move through complex ideas, one clear section at a time.</p>
+<p>关于离线资源，可阅读这条<a epub:type="noteref" id="note-ref" href="#preview-note">补充说明 [1]</a>。</p>
+<p class="source-note">原创排版小样 · 2026-12-10<br/>不是 GitBook 官方电子书，也不是外部网站的抓取成果。</p><hr/><h2 id="preview-callouts">更多内容组件</h2>
+<p class="eyebrow">内容组件</p>
+<h1 id="preview-components">细节保持一致</h1>
+<p class="subtitle">提示框、表格与展开内容，共享同一套视觉规则。</p>
+<h2 id="callouts">四种提示框</h2>
+<aside class="callout info"><p class="callout-title">提示</p><p>用于背景信息与阅读补充，采用中性的浅灰色。</p></aside>
+<aside class="callout success"><p class="callout-title">完成</p><p>内容已整理，并保留了对应的原始来源。</p></aside>
+<aside class="callout warning"><p class="callout-title">注意</p><p>原站的多标签代码，需要逐个标签提取并展开。</p></aside>
+<aside class="callout danger"><p class="callout-title">警告</p><p>缺失页面不能被静默跳过，应在交付记录中列明。</p></aside>
+<h2 id="tables">适合窄屏的表格</h2>
+<table><caption>内容与书内形式</caption><thead><tr><th scope="col">原站内容</th><th scope="col">书内处理</th></tr></thead><tbody>
+<tr><td>侧栏目录</td><td>可点击的书籍目录</td></tr>
+<tr><td>代码标签页</td><td>保留标签标题并依次展开</td></tr>
+<tr><td>宽表格</td><td>拆成有意义的列组或字段列表</td></tr>
+<tr><td>折叠内容</td><td>保留标题，完整展示正文</td></tr></tbody></table>
+<h2 id="tabs">代码标签页展开</h2>
+<p class="tab-title">Python</p><pre><code>print("随时开始阅读")</code></pre>
+<p class="tab-title">JavaScript</p><pre><code>console.log("随时开始阅读");</code></pre>
+<h3 id="long-code">长行与长标识符</h3>
+<p>下方故意放置很长的字符串，以便检查窄屏和放大字号后的完整显示。</p>
+<pre><code>resource = "https://example.com/documentation/tutorials/very-long-resource-name-without-shortcuts/ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"</code></pre>
+<h2 id="notes">来源与脚注</h2>
+<aside epub:type="footnote" id="preview-note" class="footnotes"><p>[1] 图片与样式保存在书内，原始网页链接仍可供联网访问。<a href="#note-ref">返回正文</a></p></aside>
+<p><a href="#reading">返回“从网页到电子书”</a></p>
+<p class="source-note">本章用于检查提示框语义、代码折行、表格、目录锚点和跨章返回链接。</p></body></html>

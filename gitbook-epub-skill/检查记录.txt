@@ -1,0 +1,36 @@
+GitBook 风格 EPUB 技能与排版样书检查记录
+检查日期：2026-12-10
+GitBook 网页原始取样日期：2026-11-22
+
+技能包：gitbook-epub.zip
+技能名称：gitbook-epub
+字体偏好：中文正文与标题优先苹方（PingFang SC/TC），西文字形优先 Inter；行内代码及代码块优先 Consolas，中文代码注释优先回退到苹方。
+字体文件未嵌入，缺少相应字体时使用回退字体。
+包内文件：SKILL.md、assets/gitbook-epub.css、references/design-basis.md、agents/openai.yaml
+
+已完成：
+- 读取 GitBook 官方 Quickstart 页面 HTML 及其公开 CSS，核对字体声明、浅色调色板、标题尺寸、正文列宽和代码块形态。
+- 运行 skill-creator 自带 quick_validate.py：Skill is valid。
+- 校验 UI 元数据及 skill 中的本地资源引用。
+- EPUB 样书采用原创示例，共 2 个内容章节和 1 个可见导航文档。
+- 样书 ZIP 容器、XML、manifest、spine、资源声明及 21 处本地引用检查通过。
+- 最终 EPUB 内嵌 CSS 与技能包中的 CSS 完全一致；正文资源均保存在包内。
+- 使用最终 EPUB 解包后的 XHTML，在 Chromium 中检查 390/768 宽度、16/24px 正文字号、浅色/深色，共 16 个组合；未发现页面或代码、表格、图片、提示框横向溢出。
+- 目视检查桌面预览与窄屏大字号长图；标题、提示框、表格及代码折行可读。
+
+验证边界：
+- 未运行 EPUBCheck；当前系统没有可运行的 Java Runtime。基础包检查不等于 EPUB 标准合规认证。
+- 未在实际 EPUB 阅读器内验证分页、导入兼容性或阅读器设置覆盖。网页预览不能证明这些项目。
+- 样书用于确认排版，不是任何外部网站的抓取成果。
+- 此主题是 GitBook 风格的 EPUB 适配，不是 GitBook 官方提供的电子书主题。字体随设备回退；用户可在阅读器内覆盖排版。
+
+使用示例：
+使用 $gitbook-epub，把这个文档网站整理成 EPUB，按原站目录顺序，保留全部正文、代码和图片。网址：……
+
+文件说明：
+GitBook风格排版样书.epub：可用阅读器打开的原创排版小样。
+GitBook风格排版预览.html：自包含的浏览器视觉预览，带阅读器式外侧留白。
+GitBook风格排版预览.png：上述浏览器预览的首屏截图。
+
+参考：https://gitbook.com/docs/getting-started/quickstart
+更多一手参考与观察/适配值区别见技能包 references/design-basis.md。
