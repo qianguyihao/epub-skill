@@ -28,9 +28,9 @@ GitBook 网页原始取样日期：2026-11-22
 使用 $gitbook-epub，把这个文档网站整理成 EPUB，按原站目录顺序，保留全部正文、代码和图片。网址：……
 
 文件说明：
-GitBook风格排版样书.epub：可用阅读器打开的原创排版小样。
-GitBook风格排版预览.html：自包含的浏览器视觉预览，带阅读器式外侧留白。
-GitBook风格排版预览.png：上述浏览器预览的首屏截图。
+examples/GitBook风格排版样书.epub：可用阅读器打开的原创排版小样。
+examples/GitBook风格排版预览.html：自包含的浏览器视觉预览，带阅读器式外侧留白。
+examples/GitBook风格排版预览.png：上述浏览器预览的首屏截图。
 
 参考：https://gitbook.com/docs/getting-started/quickstart
 更多一手参考与观察/适配值区别见技能包 references/design-basis.md。

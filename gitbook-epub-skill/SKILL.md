@@ -9,6 +9,8 @@ description: 抓取用户指定的文档、教程或文章网站，保留完整�
 
 参考对象是 2026-11-22 核对的 GitBook 当前官方文档浅色页面，不是旧版 GitBook CLI 的默认主题。GitBook 允许站点定制；这里固定一套可复用的 EPUB 适配样式，不声称它是 GitBook 官方发布的 EPUB 主题，也不承诺不同阅读器逐像素一致。核对来源或调整设计时，读 [references/design-basis.md](references/design-basis.md)。
 
+排版样本保存在 `examples/`：[EPUB 样书](examples/GitBook风格排版样书.epub)、[HTML 预览](examples/GitBook风格排版预览.html)、[PNG 预览](examples/GitBook风格排版预览.png)。
+
 ## 任务默认值
 
 - 用户给单篇文章链接：制作该文章；给文档入口并说“整站”：覆盖同语言、同版本、同文档区的目录树。不要由一个入口扩展到所有子域、语言、版本或外链。
